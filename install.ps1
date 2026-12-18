@@ -12,7 +12,7 @@ $InitCode = @"
 if (`$env:PSModulePath -notlike "*`$ModulesPath*") {
     `$env:PSModulePath += "`$Separator`$ModulesPath"
 }
-Import-Module ProfileLoader
+Import-Module ProfileLoader -Force -Global
 "@
 
 Set-Content -Path $PROFILE -Value $InitCode -Encoding UTF8
